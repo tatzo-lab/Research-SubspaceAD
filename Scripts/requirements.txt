@@ -1,0 +1,13 @@
+# CPU-only. On PyPI the Linux torch wheel is the CUDA build and pulls ~4 GB of
+# nvidia-* packages; if download.pytorch.org is reachable from your network,
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# installs a ~200 MB wheel instead. These versions are for Linux; the article was
+# measured on an Intel Mac with requirements-macos-intel.txt.
+torch==2.15.0
+transformers==5.22.1
+numpy==2.5.3
+scikit-learn==1.9.1
+opencv-python-headless==5.0.0.93
+pillow==12.3.0
+matplotlib==3.11.2
+pydantic==2.13.5

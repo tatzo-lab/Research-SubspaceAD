@@ -1,0 +1,6 @@
+Research-SubspaceAD
+
+This repository includes code adapted from the following project.
+
+SubspaceAD (https://github.com/CLendering/SubspaceAD), Apache License 2.0
+   Adapted in Scripts/src/model/. The inference steps were rewritten as separate modules.

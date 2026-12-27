@@ -1,0 +1,11 @@
+# Intel Mac, CPU only. These are the versions the article measured.
+# torch 2.2.2 is the last release on PyPI with macOS x86_64 wheels. It was built
+# against NumPy 1.x, and transformers 5 needs a newer torch, hence the pins.
+torch==2.2.2
+transformers==4.49.0
+numpy==1.26.4
+scikit-learn==1.5.2
+opencv-python-headless==4.9.0.80
+pillow==11.0.0
+matplotlib==3.9.2
+pydantic==2.10.6
