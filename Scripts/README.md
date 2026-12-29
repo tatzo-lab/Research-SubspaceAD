@@ -1,6 +1,6 @@
 # Scripts
 
-SubspaceAD（CVPR 2026）をCPUで動かす実験コードです。数値と考察は
+SubspaceAD（CVPR 2026）をCPUで動かす実験コードです。数値は
 [調査ドキュメント](../docs/SubspaceAD.md)の第3部にあります。
 
 ## 環境構築
